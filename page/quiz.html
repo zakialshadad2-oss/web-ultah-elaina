@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial scale=1.0">
+        <title>Quiz Dimulai</title>
+        <link rel="stylesheet" href="../assets/css/style_quiz.css"/>
+        <link rel="icon" type="image/png" href="../assets/background/icon.png">
+    </head>
+    <body>
+        <div class="buttonHome">
+
+        </div>
+        <div class="backsound">
+            <audio id="bgm" loop>
+                <source src="../assets/backsound/White Blossoms.mp3" type="audio/mpeg">
+            </audio>
+            <button type="button" class="tombol-lagu" id="tombol-lagu" onclick="tombolMusik()">🎵 Musik Off</button>
+        </div>
+
+        <div class="card-quiz">
+            <div id="soal1" class="soal">
+                <p class="pertanyaan">1. Karakter Elaina berasal dari anime apa?</p>
+                <input type="text" id="jawaban" placeholder="Masukan jawaban" class="jawaban"><br>
+                <button type="submit" onclick="cekJawaban1()" class="next">Next</button>
+            </div>
+
+            <div id="soal2" style="display: none;" class="soal">
+                <p class="pertanyaan">2. Apa roti favorit Elaina?</p>
+                <input type="text" id="jawaban2" placeholder="Masukan jawaban" class="jawaban"><br>
+                <button type="submit" onclick="cekJawaban2()" class="next">Next</button>
+            </div>
+
+            <div id="soal3" style="display: none;" class="soal">
+                <p class="pertanyaan">3. Apa makanan yang Elaina gak suka?</p>
+                <input type="text" id="jawaban3" placeholder="Masukan jawaban" class="jawaban"><br>
+                <button type="submit" onclick="cekJawaban3()" class="next">Next</button>
+            </div>
+            <div id="pindahPage" style="display: none;" class="page">
+                <p class="pertanyaan">Mau Pindah Halaman?</p>
+                <button type="submit" onclick="pindahHalaman()" id="indexPage" class="tombol-utama">Yes</button>
+                <button type="submit" onclick="pindahHalaman1()" id="pageUtama" class="tombol-utama">No</button>
+            </div>
+            <p id="pesan"></p>
+        </div>
+    </body>
+    <script src="../assets/js/script.js"></script>
+</html>

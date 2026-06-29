@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title id="title">Ulang Tahun Elaina</title>
+        <link rel="stylesheet" href="../assets/css/style_page_3.css"/>
+    </head>
+    <body>
+        <div class="backsound">
+            <audio id="bgm" loop>
+                <source src="../assets/backsound/White Blossoms.mp3" type="audio/mpeg">
+            </audio>
+            <button type="button" class="tombol-lagu" id="tombol-lagu" onclick="tombolMusik()">🎵 Musik Off</button>
+        </div>
+        <div id="awal" class="awal">
+            <button id="btn" class="masuk-awal">Masuk✨</button>
+        </div>
+        <div id="main" style="display: none;" class="main">
+            <div class="navbar">
+                <a href="#pesan" class="pesan-navbar" id="btnHome">Pesan</a>
+                <a href="#gallery" class="gallery-navbar" id="btn2">Gallery</a>
+            </div>
+            <h1 class="h1">Happy Birthday Elaina🎉✨</h1>
+            <div class="pesan" id="pesan">
+                <div class="pesan1">
+                    <p>Pesan Untuk Elaina #1</p>
+                    <p>Selamat ulang tahun Elaina, semoga hari-harimu selalu menyenangkan dan 
+                        selalu diberikan kesehatan❤💖</p>
+                </div>
+                <div class="pesan2" id="pesan2">
+                    <p>Pesan Untuk Elaina #2</p>
+                    <p>Tidak terasa umur kamu bertambah lagi😄.
+                    Sekarang dan kedepan nya kalau kamu butuh senderan atau bantuan bilang aja,
+                    aku akan selalu ada di sisi kamu.</p>
+                </div>
+            </div>
+        </div>
+        <div>
+            <div class="gallery" id="gallery" style="display: none;">
+                <a href="#pesan" id="btnPesan">Pesan</a>
+                <h1 class="h2">Album Elaina</h1>
+                <div class="foto" id="foto"></div>
+            </div>
+        </div>
+    </body>
+    <script src="../assets/js/script_page_2.js"></script>
+</html>

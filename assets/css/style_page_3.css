@@ -1,0 +1,324 @@
+body {
+    background-image: url(../background1/background\ \(1\).jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    opacity: 0;
+    animation: muncul 2s forwards;
+    overflow-x: hidden;
+    margin: 0;
+    
+}
+
+@keyframes muncul {
+    to {opacity: 1;}
+}
+
+.tombol-lagu {
+    position: fixed;
+    z-index: 9999;
+    text-decoration: none;
+    font-family: monospace, fantasy;
+    padding: 5px;
+    width: 9%;
+    transition: transform 0.3s ease;
+    text-align: center;
+    justify-content: center;
+    transform: translateX(-80px);
+}
+
+.tombol-lagu:hover {
+    transform: translateX(0px);
+}
+
+.main {
+    opacity: 0;
+    animation: muncul 2s forwards;
+    background-image: url(../background1/background\ \(2\).jpg);
+    background-size: cover;
+    min-height: 100vh;
+    margin: 0;
+}
+
+@keyframes muncul {
+    to { opacity: 1; }
+}
+
+.navbar {
+    background-color: transparent;
+    color: white;
+    padding: 15px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    gap: 20px;
+}
+
+.h1 {
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+    text-decoration: overline;
+    color: black;
+    transition: 0.3s ease;
+}
+
+.h1:hover {
+    color: whitesmoke;
+    transform: translateY(-5px);
+}
+
+.awal {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 100%;
+    animation: muncul 2s forwards;
+}
+
+@keyframes muncul {
+    to { opacity: 1; }
+}
+
+.masuk-awal {
+    background: white;
+    color: rgb(27, 25, 25);
+    text-decoration: none;
+    font-family: monospace, fantasy;
+    padding: 15px;
+    border-radius: 10px;
+    width: 15%;
+    border: 1px solid;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.4s ease;
+    margin-top: 80vh;
+}
+
+.masuk-awal:hover {
+    transform: scale(1.07);
+}
+
+.pesan-navbar {
+    background: white;
+    color: rgb(27, 25, 25);
+    text-decoration: none;
+    font-family: monospace, fantasy;
+    padding: 10px;
+    border-radius: 5px;
+    width: 10%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.4s ease;
+}
+
+.pesan-navbar:hover {
+    transform: scale(1.07);
+}
+
+.gallery-navbar {
+    background: white;
+    color: rgb(27, 25, 25);
+    text-decoration: none;
+    font-family: monospace, fantasy;
+    padding: 10px;
+    border-radius: 5px;
+    width: 10%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.4s ease;
+}
+
+.gallery-navbar:hover {
+    transform: scale(1.07);
+}
+
+.gallery {
+    background-image: url(../background1/background\ \(3\).jpg);
+    opacity: 0;
+    animation: muncul 2s forwards;
+}
+
+@keyframes muncul {
+    to {opacity: 1;}
+}
+
+.pesan1 {
+    font-family: 'Courier New', Courier, monospace;
+    background-color: rgb(121, 156, 231);
+    padding: 1.5%;
+    padding-bottom: 7%;
+    width: 30%;
+    transform: translateX(20vh);
+    border-radius: 10px;
+    transition: transform 1.0s ease;
+    backdrop-filter: blur(6px);
+    background: rgba(121, 156, 231, 0.85);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+}
+
+.pesan1:hover {
+    transform: translate(20vh, -2vh);
+}
+
+.pesan2 {
+    font-family: 'Courier New', Courier, monospace;
+    background-color: rgb(121, 156, 231);
+    padding: 1.5%;
+    padding-bottom: 5%;
+    width: 29%;
+    transform: translate(110vh, -8vh);
+    border-radius: 10px;
+    transition: transform 1.0s ease;
+    backdrop-filter: blur(6px);
+    background: rgba(121, 156, 231, 0.85);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+    position: relative;
+}
+
+.pesan2:hover {
+    transform: translate(110vh, -12vh);
+}
+
+.pesan1::before,
+.pesan2::before {
+    content: "💌";
+    position: absolute;
+    top: -14px;
+    left: 20px;
+    font-size: 22px;
+}
+
+.body {
+    opacity: 0;
+    animation: muncul 2s forwards;
+}
+
+@keyframes muncul {
+    to { opacity: 1; }
+}
+
+a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    font-size: 20px;
+    color: transparent;
+    transition: transform 0.3s ease;
+}
+
+a:hover {
+    transform: scale(1.05);
+
+}
+
+.h2 {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    text-decoration: underline;
+    color: aliceblue;
+    transition: 0.3s ease;
+    padding-bottom: 30px;
+    margin: 0;
+}
+
+.h2:hover{
+    color: rgb(39, 163, 247);
+}
+
+.foto {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 13px;
+}
+
+.foto img{
+    width: 100%;
+    height: 90%;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.foto img:hover {
+    transform: translateY(-14px) scale(1.03);
+}
+
+@media (max-width: 768px) {
+    body {
+        background-image: url(../background1/background\ \(4\).jpg);
+        background-size: cover;
+    }
+
+    .main {
+        background-image: url(../background1/background\ \(7\).jpg);
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        min-height: 100vh;
+    }
+
+    .gallery {
+        background-image: url(../background1/background\ \(6\).jpg);
+        background-position: center;
+    }
+
+    .ucapanawal {
+        color: black;
+    }
+    
+    .ucapanawal:hover{
+        color: rgb(39, 163, 247);
+    }
+
+    .navbar {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .masuk-awal,
+    .pesan-navbar,
+    .gallery-navbar {
+        width: 80px;
+        font-size: 16px;
+    }
+
+    .awal {
+        gap: 20px;
+    }
+
+    .pesan1,
+    .pesan2 {
+        width: 90%;
+        transform: none;
+        margin: 0 auto 20px auto;
+    }
+
+    .pesan1:hover,
+    .pesan2:hover {
+        transform: translateY(-5px);
+    }
+
+    .foto {
+        justify-content: center;
+        gap: 16px;
+    }
+
+    .foto1 {
+        width: 45%;
+        height: auto;
+    }
+
+    .tombol-lagu {
+        width: 30%;
+        transform: translateX(-60%);
+    }
+}

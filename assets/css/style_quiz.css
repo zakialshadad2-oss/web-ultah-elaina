@@ -1,0 +1,115 @@
+@font-face {
+    font-family: "Cinzel";
+    src: url(../font/Cinzel-Regular.otf);
+}
+@font-face {
+    font-family: "Playfair Display";
+    src: url(../font/PlayfairDisplay-Regular.ttf);
+}
+
+body {
+    background-image: url(../background/background\ \(2\).png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    margin: 0;
+    overflow: hidden;
+}
+
+.tombol-lagu {
+    background: rgb(214, 19, 221);
+    color: whitesmoke;
+    text-decoration: none;
+    font-family: "Cinzel";
+    padding: 5px;
+    border-radius: 7px;
+    width: 18vh;
+    transition: transform 0.3s ease;
+    text-align: center;
+    display: flex;
+    justify-self: right;
+    margin: 0;
+}
+
+.card-quiz {
+    width: 50%;
+    margin-top: 20vh;
+    background: #2B246D;
+    backdrop-filter: blur(10px);
+    border: 2px solid #4D349D;
+    border-radius: 20px;
+    justify-self: center;
+    text-align: center;
+    padding-bottom: 5%;
+}
+
+.pertanyaan {
+    color: white;
+    font-family: "Cinzel";
+    height: 50px;
+}
+
+.jawaban {
+    text-align: left;
+    color: white;
+    font-family: "Cinzel";
+    background-color: #2B246D;
+    border: 2px solid #4D349D;
+    border-radius: 8px;
+    width: 50%;
+    margin-top: 5%;
+    padding: 5%;
+}
+
+.next {
+    background: rgb(214, 19, 221);
+    color: whitesmoke;
+    text-decoration: none;
+    font-family: "Cinzel";
+    border: none;
+    padding: 5px;
+    border-radius: 7px;
+    width: 10%;
+    transition: transform 0.3s ease;
+    display: flex;
+    justify-self: right;
+    justify-content: center;
+    margin: 0;
+    transform: translate(-5vh, 10vh);
+}
+
+.tombol-utama {
+    background: rgb(214, 19, 221);
+    color: whitesmoke;
+    text-decoration: none;
+    font-family: "Cinzel";
+    border: none;
+    padding: 5px;
+    border-radius: 7px;
+    width: 10%;
+    justify-self: center;
+    justify-content: center;
+    margin: 2vh;
+    transition: transform 0.4ss ease;
+}
+
+.tombol-utama:hover {
+    transform: scale(1.2);
+}
+
+@media (max-width: 1060px) {
+    .card-quiz {
+        width: 80%;
+        padding-bottom: 8%;
+    }
+
+    .next {
+        width: 20%;
+        transform: translate(-3vh, 4vh);
+    }
+
+    .tombol-lagu {
+        width: 25%;
+    }
+}
